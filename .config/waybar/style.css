@@ -1,5 +1,5 @@
 /* importa as cores do Pywal */
-@import "../../.cache/wal/colors-waybar.css";
+@import "../../.cache/wal/colors-waybar-custom.css";
 
 * {
     border: none;
@@ -8,9 +8,10 @@
 }
 
 window#waybar {
-    background-color: rgba(30, 30, 46, 0.8);
+    /* background-color: rgba(30, 30, 46, 0.8); */
+    background-color: @background;
     color: @color4;
-    border-bottom: 2px solid @color4; 
+    border-bottom: 2px solid @color4;
 }
 
 #custom-nwglook,
