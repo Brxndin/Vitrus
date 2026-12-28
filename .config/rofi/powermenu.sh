@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 
 lock=" 󰌾 "
-suspend=" 󰒲 "
+suspend=" 󰤄 "
 logout=" 󰍃 "
-reboot="  "
-shutdown=" ⏻ "
+reboot=" 󰜉 "
+shutdown=" 󰐥 "
 
 options="$lock\n$suspend\n$logout\n$reboot\n$shutdown"
 chosen="$(echo -e "$options" | rofi -dmenu -i -theme ~/.config/rofi/powermenu.rasi -p "Power:")"
