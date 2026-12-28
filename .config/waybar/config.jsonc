@@ -24,8 +24,8 @@
             "9": "九",
             "10": "十",
             // "active": "",
-            "default": "",
-            "urgent": ""
+            // "default": "",
+            "urgent": ""
         },
         "persistent-workspaces": {
             "*": 5 
