@@ -4,7 +4,7 @@ Dotfiles de customizações para o sistema operacional Arch Linux usando como ba
 
 > O repositório serve principalmente para manter atualizado o sistema que eu uso diariamente, então ainda não tem um tutorial de instalação. Mas, se você sabe mexer com isso, aproveite o que precisar.
 
-<img src="examples/split_4.png" alt="Exemplo de três janelas divididas na mesma workspace.">
+<img src="examples/exemplo_animado.gif" alt="Exemplo de uso do sistema, com abertura de janelas, movimentação e troca de wallpaper e cores automaticamente.">
 
 ## Conteúdo
 
@@ -47,8 +47,8 @@ Algumas imagens de exemplo com os efeitos do sistema e dinâmica de cores e wall
 
 | | |
 | :---: | :---: |
-| <img src="examples/split_e_powermenu.png" alt="Exemplo de três janelas divididas na mesma workspace e do powermenu no meio delas."> | <img src="examples/rofi_1.png" alt="Exemplo do Rofi num wallpaper de cores azuladas."> |
-| <img src="examples/rofi_2.png" alt="Exemplo do Rofi num wallpaper de cores rosadas."> | <img src="examples/split_2.png" alt="Exemplo de duas janelas dividindo o espaço da workspace."> |
+| <img src="examples/split_1.png" alt="Exemplo de três janelas divididas na mesma workspace."> | <img src="examples/rofi_1.png" alt="Exemplo do Rofi num wallpaper de cores rosa e bege."> |
+| <img src="examples/rofi_2.png" alt="Exemplo do Rofi num wallpaper de cores azul e bege."> | <img src="examples/split_2.png" alt="Exemplo de duas janelas dividindo o espaço da workspace."> |
 
 ## Observações
 
