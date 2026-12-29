@@ -1,4 +1,4 @@
-# Arch + Hyprland
+# Vitrus
 
 Dotfiles de customizações para o sistema operacional Arch Linux usando como base o Hyprland e outros pacotes.
 
