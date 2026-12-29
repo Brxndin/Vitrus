@@ -1,60 +1,66 @@
+<div align="center">
+
 # Vitrus
 
-Dotfiles de customizações para o sistema operacional Arch Linux usando como base o Hyprland e outros pacotes.
+🌐 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
 
-> O repositório serve principalmente para manter atualizado o sistema que eu uso diariamente, então ainda não tem um tutorial de instalação. Mas, se você sabe mexer com isso, aproveite o que precisar.
+</div>
 
-<img src="examples/exemplo_animado.gif" alt="Exemplo de uso do sistema, com abertura de janelas, movimentação e troca de wallpaper e cores automaticamente.">
+Dotfiles for customizing Arch Linux using Hyprland and supporting packages.
 
-## Conteúdo
+> This repository mainly tracks the daily system setup I use, so there is no installation guide yet. If you know your way around these tools, feel free to take whatever is useful.
 
-A interface criada busca juntar leveza, praticidade e estética, com a estilização baseada no Glassmorphism.
+<img src="examples/exemplo_animado.gif" alt="System usage example showing windows opening, moving, and wallpapers and colors changing automatically."/>
 
-Ela funciona baseada, principalmente, em atalhos de teclado, o que dá certa velocidade mas exige uso diário para se acostumar. Apesar de não terem menus dedicados para a customização e estética, o foco é esse, então dá pra mudar praticamente tudo.
+## Contents
 
-O que tem nesse repositório é só um formato opinativo e que eu uso no dia a dia.
+The interface aims to combine lightness, practicality, and aesthetics, styled around Glassmorphism.
 
-Os principais pacotes usados para a customização foram:
+It relies mostly on keyboard shortcuts, which feels fast once you get used to it but takes daily practice. Even if there are no dedicated menus, the focus is on customization and aesthetics, so you can change almost everything.
 
-- **Core:** Hyprland (com Hyprlock e Hypridle), Waybar, Rofi, SDDM.
-- **Terminal e Shell:** Kitty, Zsh, Fastfetch, Starship.
-- **Aparência e Utilitários:** Mako, Thunar, awww e Pywal.
+Everything here is an opinionated format tailored to my day-to-day workflow.
 
-Além disso, foram feitos diversos scripts em Shell para automatizar algumas tarefas como, por exemplo:
+Main packages used:
 
-- **Wallpaper e cores:** troca de wallpapers (incluindo GIFs) e cores dinâmicas das ferramentas e janelas dos aplicativos baseadas em sua paleta de cores.
-- **Notificações:** atualizações disponíveis para o sistema ao iniciar, música atual do Spotify.
-- **Screenshot:** script para automatizar a chamada das ferramentas, a nomeclatura e o salvamento de screenshots.
-- **Game Mode:** opção de desativar certos efeitos e consumir menos recursos da placa de vídeo enquanto estiver em jogo (ou em qualquer outro momento)
-- **System Lock:** wallpapers aleatórios ao bloquear a tela do sistema (Hyprlock).
+- **Core:** Hyprland (with Hyprlock and Hypridle), Waybar, Rofi, SDDM.
+- **Terminal & Shell:** Kitty, Zsh, Fastfetch, Starship.
+- **Appearance & Utilities:** Mako, Thunar, awww, and Pywal.
 
-## Atalhos
+There are also several Shell scripts to automate tasks, such as:
 
-Lista dos atalhos principais. Para uma lista completa, verifique o arquivo [`./.config/hypr/hyprland.lua`](./.config/hypr/hyprland.lua).
+- **Wallpapers & colors:** wallpaper switching (including GIFs) and dynamic colors for tools and application windows based on their color palette.
+- **Notifications:** available system updates on startup and current Spotify track.
+- **Screenshots:** script to automate tool invocation, naming, and saving.
+- **Game Mode:** option to disable certain effects and reduce GPU usage while gaming (or anytime else).
+- **System Lock:** random wallpapers when locking the screen (Hyprlock).
 
-| Atalho | Ação |
+## Keybindings
+
+Main shortcuts. For the full list, check [`./.config/hypr/hyprland.lua`](./.config/hypr/hyprland.lua).
+
+| Shortcut | Action |
 | :--- | :--- |
-| `SUPER + Q` | Abrir Kitty (terminal) |
-| `SUPER + R` | Abrir Rofi (menu de apps) |
-| `SUPER + X` | Abrir Rofi (powermenu) |
-| `SUPER + E` | Abrir Thunar (arquivos e pastas) |
-| `SUPER + C` | Fechar janela atual |
-| `SUPER + L` | Bloquear tela (Hyprlock) |
+| `SUPER + Q` | Open Kitty (terminal) |
+| `SUPER + R` | Open Rofi (app launcher) |
+| `SUPER + X` | Open Rofi (powermenu) |
+| `SUPER + E` | Open Thunar (files and folders) |
+| `SUPER + C` | Close active window |
+| `SUPER + L` | Lock screen (Hyprlock) |
 
-## Exemplos
+## Examples
 
-Algumas imagens de exemplo com os efeitos do sistema e dinâmica de cores e wallpapers com os aplicativos. É possível ver mais exemplos em [`./examples`](./examples)
+Some example images showing system effects and dynamic wallpapers/colors across apps. More examples are in [`./examples`](./examples).
 
 | | |
 | :---: | :---: |
-| <img src="examples/split_1.png" alt="Exemplo de três janelas divididas na mesma workspace."> | <img src="examples/rofi_1.png" alt="Exemplo do Rofi num wallpaper de cores rosa e bege."> |
-| <img src="examples/rofi_2.png" alt="Exemplo do Rofi num wallpaper de cores azul e bege."> | <img src="examples/split_2.png" alt="Exemplo de duas janelas dividindo o espaço da workspace."> |
+| <img src="examples/split_1.png" alt="Three windows tiled in the same workspace."/> | <img src="examples/rofi_1.png" alt="Rofi over a pink and beige wallpaper."/> |
+| <img src="examples/rofi_2.png" alt="Rofi over a blue and beige wallpaper."/> | <img src="examples/split_2.png" alt="Two windows sharing the workspace."/> |
 
-## Observações
+## Notes
 
-- **AUR:** Essa customização evita o uso de pacotes do AUR por questões de segurança e compatibilidade maior.
-- **Python-Pywal:** Quando instalei o Pywal, ele ainda estava nos repositórios oficiais. Atualmente, como foi removido, talvez seja necessário baixar por outros meios ou usar algum substituto (como o `matugen`, que eu não uso por conta do resultado ser um pouco diferente). No caso de um substituto, talvez seja necessário ajustar os templates de cores que são gerados.
-- **Fontes e ícones:** O setup usa **JetBrainsMono Nerd**, então glifos podem parecer quebrados no navegador do GitHub.
-- **Instalação:** Usei `archinstall` com NetworkManager, btrfs, systemd-boot e type Minimal (então a maioria das coisas teve que ser baixada manualmente).
-- **Configurações e IA:** A maior parte das configurações foi feita pesquisando e usando o Gemini, mas alguns atalhos, pacotes, funcionalidades e a escolha do estilo foram pessoais.
-- **Nvidia RTX:** Algumas configurações e pacotes específicos foram usados por conta da minha GPU ser uma Nvidia RTX. O Hyprland não lida tão bem com os drivers, então são necessárias algumas configurações manuais específicas e alguns pacotes a mais para melhorar o funcionamento.
+- **AUR:** This setup avoids AUR packages for better security and compatibility.
+- **Python-Pywal:** Pywal was in the official repos when I installed it. Since it was removed, you may need an alternative source or a replacement (such as `matugen`, which I do not use because the result is different). Replacements may require adjusting generated color templates.
+- **Fonts & icons:** Uses **JetBrainsMono Nerd**, so glyphs may look broken in the GitHub web view.
+- **Installation:** Installed via `archinstall` with NetworkManager, btrfs, systemd-boot, and Minimal type (most packages were installed manually).
+- **Configs & AI:** Most configs were written with research and Gemini, while keybindings, packages, features, and visual choices are personal.
+- **Nvidia RTX:** Some configs and extra packages are specific to my Nvidia RTX GPU, since Hyprland requires some manual workarounds with Nvidia.
