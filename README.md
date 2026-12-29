@@ -1,7 +1,7 @@
 <h1 align="center">Vitrus</h1>
 
 <p align="center">
-    🌐 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
+    🌐 <a href="README.md">English</a> | <a href="README.pt-BR.md">Português (Brasil)</a>
 </p>
 
 Dotfiles for customizing Arch Linux using Hyprland and supporting packages.
