@@ -1,16 +1,14 @@
-<div align="center">
+<h1 align="center">Vitrus</h1>
 
-# Vitrus
-
-🌐 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
-
-</div>
+<p align="center">
+    🌐 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
+</p>
 
 Dotfiles for customizing Arch Linux using Hyprland and supporting packages.
 
-> This repository mainly tracks the daily system setup I use, so there is no installation guide yet. If you know your way around these tools, feel free to take whatever is useful.
-
 <img src="examples/exemplo_animado.gif" alt="System usage example showing windows opening, moving, and wallpapers and colors changing automatically."/>
+
+> This repository mainly tracks the daily system setup I use, so there is no installation guide yet. If you know your way around these tools, feel free to take whatever is useful.
 
 ## Contents
 
