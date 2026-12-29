@@ -9,7 +9,7 @@ shutdown=" 󰐥 "
 options="$lock\n$suspend\n$logout\n$reboot\n$shutdown"
 chosen="$(echo -e "$options" | rofi -dmenu -i -theme ~/.config/rofi/powermenu.rasi -p "Power:")"
 
-case $chosen in
+case "$chosen" in
     $lock)
         ~/.config/hypr/lock_runner.sh
         ;;

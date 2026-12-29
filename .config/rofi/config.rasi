@@ -1,8 +1,8 @@
 configuration {
     modi: "drun,run";
     show-icons: true;
-    display-drun: " ";
-    display-run: " ";
+    display-drun: "  ";
+    display-run: "  ";
     drun-display-format: "{name}";
     font: "JetBrainsMono Nerd Font 11";
     icon-theme: "Papirus-Dark";
@@ -62,7 +62,7 @@ listview {
     padding: 10px;
     background-color: transparent;
 
-    border:       1px 0px 0px; 
+    border: 1px 0px 0px;
     border-color: @accent;
 }
 
