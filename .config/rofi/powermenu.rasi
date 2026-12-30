@@ -9,7 +9,7 @@ window {
     background-color: @bg-window;
     text-color: @accent;
     border-radius: 0px;
-    width: 770px;
+    width: 760px;
     location: center;
     x-offset: 0;
     y-offset: 0;
