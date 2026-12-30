@@ -58,6 +58,7 @@ Some example images showing system effects and dynamic wallpapers/colors across 
 
 - **AUR:** This setup avoids AUR packages for better security and compatibility.
 - **Python-Pywal:** Pywal was in the official repos when I installed it. Since it was removed, you may need an alternative source or a replacement (such as `matugen`, which I do not use because the result is different). Replacements may require adjusting generated color templates.
+- **VS Code/Code OSS:** I use the extension [`vscode-wal-theme`](https://github.com/dlasagno/vscode-wal-theme), which has native integration with Python-Pywal, letting VS Code/Code OSS have the same colors as the wallpaper's palette.
 - **Fonts & icons:** Uses **JetBrainsMono Nerd**, so glyphs may look broken in the GitHub web view.
 - **Installation:** Installed via `archinstall` with NetworkManager, btrfs, systemd-boot, and Minimal type (most packages were installed manually).
 - **Configs & AI:** Most configs were written with research and Gemini, while keybindings, packages, features, and visual choices are personal.

@@ -58,6 +58,7 @@ Algumas imagens de exemplo com os efeitos do sistema e dinâmica de cores e wall
 
 - **AUR:** Essa customização evita o uso de pacotes do AUR por questões de segurança e compatibilidade maior.
 - **Python-Pywal:** Quando instalei o Pywal, ele ainda estava nos repositórios oficiais. Atualmente, como foi removido, talvez seja necessário baixar por outros meios ou usar algum substituto (como o `matugen`, que eu não uso por conta do resultado ser um pouco diferente). No caso de um substituto, talvez seja necessário ajustar os templates de cores que são gerados.
+- **VS Code/Code OSS:** Utilizo a extensão [`vscode-wal-theme`](https://github.com/dlasagno/vscode-wal-theme), que tem integração nativa com o Python-Pywal, deixando o VS Code/Code OSS com as mesmas cores da paleta do wallpaper.
 - **Fontes e ícones:** O setup usa **JetBrainsMono Nerd**, então glifos podem parecer quebrados no navegador do GitHub.
 - **Instalação:** Usei `archinstall` com NetworkManager, btrfs, systemd-boot e type Minimal (então a maioria das coisas teve que ser baixada manualmente).
 - **Configurações e IA:** A maior parte das configurações foi feita pesquisando e usando o Gemini, mas alguns atalhos, pacotes, funcionalidades e a escolha do estilo foram pessoais.
