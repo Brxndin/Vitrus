@@ -1,6 +1,6 @@
 import QtQuick
 import QtQuick.Controls
-import Qt5Compat.GraphicalEffects
+import QtQuick.Effects
 
 Rectangle {
     id: root
@@ -12,17 +12,22 @@ Rectangle {
         anchors.fill: parent
         source: config.background
         fillMode: Image.PreserveAspectCrop
+        visible: false
     }
 
-    FastBlur {
+    MultiEffect {
         anchors.fill: parent
         source: bgImage
-        radius: 32
-        
-        Rectangle {
-            anchors.fill: parent
-            color: Qt.rgba(30/255, 30/255, 46/255, 0.8) 
-        }
+        autoPaddingEnabled: false
+        blurEnabled: true
+        blur: 0.8
+        blurMax: 32
+        blurMultiplier: 1.0
+    }
+
+    Rectangle {
+        anchors.fill: parent
+        color: Qt.rgba(30/255, 30/255, 46/255, 0.35)
     }
 
     Item {
