@@ -8,6 +8,7 @@ Dotfiles for customizing Arch Linux using Hyprland and supporting packages.
 
 <img src="examples/exemplo_animado.gif" alt="System usage example showing windows opening, moving, and wallpapers and colors changing automatically."/>
 
+> [!IMPORTANT]
 > This repository mainly tracks the daily system setup I use, so there is no installation guide yet. If you know your way around these tools, feel free to take whatever is useful.
 
 ## Contents

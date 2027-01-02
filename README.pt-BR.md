@@ -8,6 +8,7 @@ Dotfiles de customizações para o sistema operacional Arch Linux usando como ba
 
 <img src="examples/exemplo_animado.gif" alt="Exemplo de uso do sistema, com abertura de janelas, movimentação e troca de wallpaper e cores automaticamente."/>
 
+> [!IMPORTANT]
 > O repositório serve principalmente para manter atualizado o sistema que eu uso diariamente, então ainda não tem um tutorial de instalação. Mas, se você sabe mexer com isso, aproveite o que precisar.
 
 ## Conteúdo
